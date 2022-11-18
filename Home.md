@@ -43,6 +43,16 @@
 | **GET** /api/orders/{orderId} | [주문상세조회](#주문상세조회-get-apiordersorderid) | 
 
 
+## Likes
+| Likes | Descriptions |
+|--|--|
+| **POST** /api/likes | [평점](#평점-post-apilikes) | 
+
+### 회원가입 POST /api/member/signup
+- 프론트
+
+
+
 
  
 
