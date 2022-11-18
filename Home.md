@@ -48,7 +48,9 @@
 |--|--|
 | **POST** /api/likes | [평점](#평점-post-apilikes) | 
 
-### 회원가입 POST /api/members/signup
+## 회원가입 POST /api/members/signup
+- 이름과 주소를 입력해 회원가입 합니다.
+
 **Request**
 ```
 {
@@ -114,6 +116,54 @@
 }
 ```
 
-### 전체상점조회 GET /api/members/{id}
- 
+### 전체상점조회 GET /api/stores
+- 상점 전체를 보여줍니다.
+
+**Response**
+```
+{
+    "success": true,
+    "data": [
+        {
+            "createdAt": "2022-11-18T22:25:32.570953",
+            "modifiedAt": "2022-11-18T22:25:32.570953",
+            "id": 1,
+            "name": "명동왕족",
+            "address": "jecheon-si",
+            "category": "JOCKBAL",
+            "avgStar": 0.0,
+            "items": [
+                {
+                    "createdAt": "2022-11-18T22:25:44.445495",
+                    "modifiedAt": "2022-11-18T22:25:44.445495",
+                    "orderHasItems": [
+                        {
+                            "amount": 0,
+                            "id": 1
+                        },
+                        {
+                            "amount": 3,
+                            "id": 2
+                        },
+                        {
+                            "amount": 3,
+                            "id": 3
+                        }
+                    ]
+                },
+                {
+                    "createdAt": "2022-11-18T22:25:44.462958",
+                    "modifiedAt": "2022-11-18T22:25:44.462958",
+                    "orderHasItems": [
+                        {
+                            "amount": 3,
+                            "id": 4
+                        }
+                    ]
+                }
+            ],
+            "likes": []
+        }
+}
+
 
