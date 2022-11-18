@@ -1,16 +1,9 @@
 ## apis
-| 멤버 | 음식점 | 메뉴 | 평점 | 주문 | 
-| :--------: | :--------: | :--------: | :--------: | :--------: |
-| [member](#member) | [store](#store) | [item](#item) | [likes](#likes) | [order](#order) |
+| 음식점 | 메뉴 | 평점 | 주문 | 
+| :--------: | :--------: | :--------: | :--------: |
+| [store](#store) | [item](#item) | [likes](#likes) | [order](#order) |
 
 ---
-
-## member
-| Members | Descriptions |
-|--|--|
-| **POST** /api/members/signup | [회원가입](#회원가입-post-apimemberssignup) | 
-| **GET** /api/members | [유저전체조회](#유저전체조회-get-apimembers) | 
-| **GET** /api/members/{id} | [유저상세조회](#유저상세조회-get-apimembersid) |
 
 ## store
 | Stores | Descriptions |
