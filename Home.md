@@ -27,8 +27,8 @@
 | Members | Descriptions |
 |--|--|
 | **POST** /api/members/signup | [회원가입](#회원가입-post-apimemberssignup) | 
-| **GET** /api/members | [유저전체조회](#유저전체조회-post-apimembers) | 
-| **GET** /api/members/{id} | [유저상세조회](#유저상세조회-post-apimembersid) |
+| **GET** /api/members | [유저전체조회](#유저전체조회-get-apimembers) | 
+| **GET** /api/members/{id} | [유저상세조회](#유저상세조회-get-apimembersid) |
 
 ## store
 | Stores | Descriptions |
