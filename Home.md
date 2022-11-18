@@ -105,7 +105,7 @@
 }
 ```
 
-### 유저상세조회 GET /api/members
+### 유저상세조회 GET /api/members/{id}
 - 한명의유저를 상세조회합니다.
 
 **Response**
