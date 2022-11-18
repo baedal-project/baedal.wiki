@@ -49,7 +49,15 @@
 | **POST** /api/likes | [평점](#평점-post-apilikes) | 
 
 ### 회원가입 POST /api/member/signup
-- 프론트
+- 프론트 에서 이름, 주소를 보내줍니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| name | string | 유저가 사용할 이름입니다.
+| address | string | 유저의 주소 입니다.
+
+
 
 
 
