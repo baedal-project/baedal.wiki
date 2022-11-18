@@ -15,3 +15,20 @@
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white">
 
 ---
+
+## apis
+| 멤버 | 음식점 | 메뉴 | 평점 | 주문 | 
+| :--------: | :--------: | :--------: | :--------: | :--------: |
+| [member](#member) | [store](#store) | [item](#item) | [likes](#likes) | [orderr](#order) |
+
+---
+
+## member
+| Members | Descriptions |
+|--|--|
+| **POST** /api/members/signup | [회원가입](#회원가입-post-apimemberssignup) | 
+| **GET** /api/members | [유저전체조회](#유저전체조회-post-apimembers) | 
+| **GET** /api/members/{id} | [유저상세조회](#유저상세조회-post-apimembersid) |
+
+ 
+
