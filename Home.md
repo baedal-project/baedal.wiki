@@ -252,7 +252,7 @@
 }
 ```
 
-## 평점 입력 POST /api/likes
+### 평점 입력 POST /api/likes
 - 가게에 대한 평점을 입력합니다.
 - Response의 data는 random하게 생성된 평점을 의미합니다.
 
