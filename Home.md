@@ -74,7 +74,7 @@
 ```
 
 ### 유저전체조회 GET /api/members
-- 유저전체를 보여줍니다.
+- 유저 전체를 보여줍니다.
 
 **Response**
 ```
@@ -99,7 +99,7 @@
 ```
 
 ### 유저상세조회 GET /api/members/{id}
-- 한명의유저를 상세조회합니다.
+- 한명의 유저를 상세조회합니다.
 
 **Response**
 ```
@@ -167,7 +167,7 @@
 }
 ```
 
-## 주문 생성 POST /api/orders
+### 주문 생성 POST /api/orders
 - 주문을 생성합니다.
 
 **Request**
@@ -198,7 +198,7 @@
 }
 ```
 
-## 주문 전체 조회 GET /api/orders
+### 주문 전체 조회 GET /api/orders
 - 주문 전체를 보여줍니다.
 
 **Response**
@@ -231,40 +231,7 @@
 }
 ```
 
-## 주문 전체 조회 GET /api/orders
-- 주문을 생성합니다.
-
-**Response**
-```
-{
-    "success": true,
-    "data": [
-        {
-            "createdAt": "2022-11-18T22:26:26.548063",
-            "modifiedAt": "2022-11-18T22:26:26.548063",
-            "orderHasItems": [
-                {
-                    "amount": 0,
-                    "id": 1
-                }
-            ]
-        },
-        {
-            "createdAt": "2022-11-18T22:26:37.41435",
-            "modifiedAt": "2022-11-18T22:26:37.41435",
-            "orderHasItems": [
-                {
-                    "amount": 3,
-                    "id": 2
-                }
-            ]
-        },
-        
-    "error": null
-}
-```
-
-## 주문 상세 조회 GET /api/orders/{ordersId}
+### 주문 상세 조회 GET /api/orders/{ordersId}
 - 주문 상세를 보여줍니다.
 
 **Response**
