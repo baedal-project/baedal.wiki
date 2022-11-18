@@ -1,4 +1,4 @@
-<h2 align="center"><b>미니 프로젝트</b></h2>
+<h2 align="center"><b>최종 프로젝트</b></h2>
 
 <h4 align="center">📆 2022.11.04 ~ 2022.12.16</h4>
 <br>
