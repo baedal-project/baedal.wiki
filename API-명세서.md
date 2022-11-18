@@ -84,7 +84,7 @@
     "storeId":1,
     "itemId":[1,2],
     "memberId":1,
-    "amount":3
+    "amount":[5,3]
 }
 ```
 **Response**
@@ -97,10 +97,13 @@
             1,
             2
         ],
-        "amount": 3,
-        "memberId": null,
-        "createdAt": "2022-11-18T22:27:04.98856",
-        "modifiedAt": "2022-11-18T22:27:04.98856"
+        "amount": [
+            5,
+            3
+        ],
+        "memberId": 1,
+        "createdAt": "2022-11-19T02:54:55.524188",
+        "modifiedAt": "2022-11-19T02:54:55.524188"
     },
     "error": null
 }
