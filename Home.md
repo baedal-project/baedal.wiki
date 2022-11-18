@@ -48,7 +48,7 @@
 |--|--|
 | **POST** /api/likes | [평점](#평점-post-apilikes) | 
 
-### 회원가입 POST /api/member/signup
+### 회원가입 POST /api/members/signup
 - 프론트 에서 이름, 주소를 보내줍니다.
 
 **Request parameters**
@@ -80,8 +80,48 @@
 }
 ```
 
+### 유저전체조회 GET /api/members
+- 유저전체를 보여줍니다.
 
+**Response**
+```
+{
+    "success": true,
+    "data": {
+        "id": 1,
+        "name": "string",
+        "address" : "string"
+        "createdAt": "2022-10-27T04:04:23.824361179",
+        "modifiedAt": "2022-10-27T04:04:23.824361179"
+    },
+    {
+        "id": 2,
+        "name": "string",
+        "address" : "string"
+        "createdAt": "2022-10-27T04:04:23.824361179",
+        "modifiedAt": "2022-10-27T04:04:23.824361179"
+    }
+    "error": null
+}
+```
 
+### 유저상세조회 GET /api/members
+- 한명의유저를 상세조회합니다.
+
+**Response**
+```
+{
+    "success": true,
+    "data": {
+        "id": 1,
+        "name": "string",
+        "address" : "string"
+        "createdAt": "2022-10-27T04:04:23.824361179",
+        "modifiedAt": "2022-10-27T04:04:23.824361179"
+    },
+    "error": null
+}
+```
 
 
  
