@@ -58,6 +58,28 @@
 | address | string | 유저의 주소 입니다.
 
 
+**Request**
+```
+{
+  "name": "string",
+  "address": "string"
+}
+```
+**Response**
+```
+{
+    "success": true,
+    "data": {
+        "id": 1,
+        "name": "string",
+        "address" : "string"
+        "createdAt": "2022-10-27T04:04:23.824361179",
+        "modifiedAt": "2022-10-27T04:04:23.824361179"
+    },
+    "error": null
+}
+```
+
 
 
 
