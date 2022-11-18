@@ -14,7 +14,7 @@
 
 ---
 
-<h2 align="center"><b>🛠 팀원 🛠</b></h3>
+<h2 align="center"><b>🙋 팀원 🙋</b></h3>
 <table align="center">
   <tbody>
     <tr>
@@ -30,7 +30,7 @@
 
 ---
 
-## 페이지
+<h2 align="center"><b>📜 Page 📜</b></h3>
 
 ### [API명세서](https://github.com/baedal-project/baedal/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 ### [기획](https://github.com/baedal-project/baedal/wiki/%EA%B8%B0%ED%9A%8D)
