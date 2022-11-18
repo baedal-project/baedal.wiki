@@ -48,7 +48,7 @@
 |--|--|
 | **POST** /api/likes | [평점](#평점-post-apilikes) | 
 
-## 회원가입 POST /api/members/signup
+### 회원가입 POST /api/members/signup
 - 이름과 주소를 입력해 회원가입 합니다.
 
 **Request**
