@@ -166,4 +166,148 @@
         }
 }
 
+## 주문 생성 POST /api/orders
+- 주문을 생성합니다.
+
+**Request**
+```
+{
+    "storeId":1,
+    "itemId":[1,2],
+    "memberId":1,
+    "amount":3
+}
+```
+**Response**
+```
+{
+    "success": true,
+    "data": {
+        "storeId": 1,
+        "itemId": [
+            1,
+            2
+        ],
+        "amount": 3,
+        "memberId": null,
+        "createdAt": "2022-11-18T22:27:04.98856",
+        "modifiedAt": "2022-11-18T22:27:04.98856"
+    },
+    "error": null
+}
+```
+
+## 주문 전체 조회 GET /api/orders
+- 주문 전체를 보여줍니다.
+
+**Response**
+```
+{
+    "success": true,
+    "data": [
+        {
+            "createdAt": "2022-11-18T22:26:26.548063",
+            "modifiedAt": "2022-11-18T22:26:26.548063",
+            "orderHasItems": [
+                {
+                    "amount": 0,
+                    "id": 1
+                }
+            ]
+        },
+        {
+            "createdAt": "2022-11-18T22:26:37.41435",
+            "modifiedAt": "2022-11-18T22:26:37.41435",
+            "orderHasItems": [
+                {
+                    "amount": 3,
+                    "id": 2
+                }
+            ]
+        },
+        
+    "error": null
+}
+```
+
+## 주문 전체 조회 GET /api/orders
+- 주문을 생성합니다.
+
+**Response**
+```
+{
+    "success": true,
+    "data": [
+        {
+            "createdAt": "2022-11-18T22:26:26.548063",
+            "modifiedAt": "2022-11-18T22:26:26.548063",
+            "orderHasItems": [
+                {
+                    "amount": 0,
+                    "id": 1
+                }
+            ]
+        },
+        {
+            "createdAt": "2022-11-18T22:26:37.41435",
+            "modifiedAt": "2022-11-18T22:26:37.41435",
+            "orderHasItems": [
+                {
+                    "amount": 3,
+                    "id": 2
+                }
+            ]
+        },
+        
+    "error": null
+}
+```
+
+## 주문 상세 조회 GET /api/orders/{ordersId}
+- 주문 상세를 보여줍니다.
+
+**Response**
+```
+{
+    "success": true,
+    "data": {
+        "createdAt": "2022-11-18T22:26:26.548063",
+        "modifiedAt": "2022-11-18T22:26:26.548063",
+        "orderHasItems": [
+            {
+                "amount": 0,
+                "id": 1
+            }
+        ]
+    },
+    "error": null
+}
+```
+
+## 평점 입력 POST /api/likes
+- 가게에 대한 평점을 입력합니다.
+- Response의 data는 random하게 생성된 평점을 의미합니다.
+
+**Request**
+```
+{
+    "memberId":1,
+    "storeId":1
+}
+```
+**Response**
+```
+{
+    "success": true,
+    "data": 3,
+    "error": null
+}
+```
+
+
+
+
+
+
+
 
