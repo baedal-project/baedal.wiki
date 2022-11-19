@@ -27,12 +27,3 @@
   </tfoot>
 </table>
 
-
----
-
-<h2 align="center"><b>📜 Page 📜</b></h3>
-
-### [API명세서](https://github.com/baedal-project/baedal/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-### [기획](https://github.com/baedal-project/baedal/wiki/%EA%B8%B0%ED%9A%8D)
-### [회고록](https://github.com/baedal-project/baedal/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
