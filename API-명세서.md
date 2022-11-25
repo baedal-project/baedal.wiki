@@ -118,26 +118,106 @@
     "success": true,
     "data": [
         {
-            "createdAt": "2022-11-18T22:26:26.548063",
-            "modifiedAt": "2022-11-18T22:26:26.548063",
-            "orderHasItems": [
-                {
-                    "amount": 0,
-                    "id": 1
-                }
-            ]
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 1,
+            "amount": 5,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T21:41:38.243895"
         },
         {
-            "createdAt": "2022-11-18T22:26:37.41435",
-            "modifiedAt": "2022-11-18T22:26:37.41435",
-            "orderHasItems": [
-                {
-                    "amount": 3,
-                    "id": 2
-                }
-            ]
+            "storeId": 2,
+            "storeName": "오향족발",
+            "itemName": "족발",
+            "itemId": 3,
+            "amount": 4,
+            "itemPrice": 2500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T21:41:38.243895"
         },
-        
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 1,
+            "amount": 5,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T22:33:25.020768"
+        },
+        {
+            "storeId": 2,
+            "storeName": "오향족발",
+            "itemName": "족발",
+            "itemId": 3,
+            "amount": 4,
+            "itemPrice": 2500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T22:33:25.020768"
+        },
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 1,
+            "amount": 5,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T23:10:27.477935"
+        },
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 2,
+            "amount": 4,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T23:10:27.477935"
+        },
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 1,
+            "amount": 5,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T23:10:31.780769"
+        },
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 2,
+            "amount": 4,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T23:10:31.780769"
+        },
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 1,
+            "amount": 5,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T23:11:23.91337"
+        },
+        ...
+    ],
     "error": null
 }
 ```
@@ -149,16 +229,30 @@
 ```
 {
     "success": true,
-    "data": {
-        "createdAt": "2022-11-18T22:26:26.548063",
-        "modifiedAt": "2022-11-18T22:26:26.548063",
-        "orderHasItems": [
-            {
-                "amount": 0,
-                "id": 1
-            }
-        ]
-    },
+    "data": [
+        {
+            "storeId": 1,
+            "storeName": "명동왕족",
+            "itemName": "족발",
+            "itemId": 1,
+            "amount": 5,
+            "itemPrice": 1500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T21:41:38.243895"
+        },
+        {
+            "storeId": 2,
+            "storeName": "오향족발",
+            "itemName": "족발",
+            "itemId": 3,
+            "amount": 4,
+            "itemPrice": 2500,
+            "memberId": 1,
+            "memberName": "yeongmin1",
+            "createdAt": "2022-11-24T21:41:38.243895"
+        }
+    ],
     "error": null
 }
 ```
