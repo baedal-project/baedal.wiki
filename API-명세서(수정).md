@@ -91,6 +91,7 @@
 
 ### 멤버상세조회 GET /api/members/{memberId}
 - 멤버 상세를 보여줍니다.
+
 **Response**
 ```
 {
